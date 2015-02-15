@@ -1,0 +1,1 @@
+This is a Wiki Article for the Georgia General Assembly API, that makes information about the Georgia General Assembly easier to access. If you've built something interesting with this API, please tell us and please consider contributing.

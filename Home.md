@@ -1,1 +1,3 @@
-Welcome to the ethics-api wiki!
+Welcome to the wiki for the **Georgia Ethics API**. This API will expose information about campaign and political ethics in the State of Georgia in a way that's easy for software developers to build on. The development of this API will facilitate the development of applications that can analyze the behaviors of Georgia politicians, identify patterns, and hopefully extract some useful knowledge for voters.
+
+**This documentation is currently more specification than documentation.**
